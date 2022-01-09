@@ -4,4 +4,4 @@ Who's working on what:
 
 | Last updated | Who | What |
 | --- | --- | --- |
-| 1/9/2022 | Dave | Character pronouns, then moving on to PELs and BGSs |
+| 1/9/2022 | Dave | Moving on to PELs and BGSs |
